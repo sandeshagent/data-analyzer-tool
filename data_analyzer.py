@@ -165,7 +165,7 @@ def plot_correlation_heatmap(df, method='pearson'):
     corr_matrix = numeric_df.corr(method=method)
     
     plt.figure(figsize=(10, 8))
-    sns.heatmap(corr_matrix, annot=True, cmap='coolwarm', fmt '.2f',
+    sns.heatmap(corr_matrix, annot=True, cmap='coolwarm', fmt='.2f',
                 linewidths=0.5, linecolor='white')
     plt.title(f'Correlation Matrix ({method})')
     plt.tight_layout()
